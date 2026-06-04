@@ -1,0 +1,11 @@
+Movie_Name,Genre,Director,Cast,Overview,Rating,Release_Year
+Inception,Action Sci-Fi,Christopher Nolan,Leonardo DiCaprio,A thief enters dreams to steal secrets,8.8,2010
+Interstellar,Sci-Fi Adventure,Christopher Nolan,Matthew McConaughey,A team travels through a wormhole,8.6,2014
+The Dark Knight,Action Crime,Christopher Nolan,Christian Bale,Batman fights Joker in Gotham,9.0,2008
+Titanic,Romance Drama,James Cameron,Leonardo DiCaprio,A love story aboard Titanic,7.9,1997
+Avatar,Sci-Fi Adventure,James Cameron,Sam Worthington,A marine explores Pandora,7.8,2009
+The Shawshank Redemption,Drama,Frank Darabont,Tim Robbins,A banker survives prison life,9.3,1994
+Forrest Gump,Drama Romance,Robert Zemeckis,Tom Hanks,Life journey of Forrest Gump,8.8,1994
+Gladiator,Action Drama,Ridley Scott,Russell Crowe,A Roman general seeks revenge,8.5,2000
+Joker,Crime Drama,Todd Phillips,Joaquin Phoenix,Origin story of Joker,8.4,2019
+The Godfather,Crime Drama,Francis Ford Coppola,Al Pacino,Story of Corleone crime family,9.2,1972

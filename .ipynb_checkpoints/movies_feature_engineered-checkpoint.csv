@@ -1,0 +1,11 @@
+Movie_Name,Genre,Director,Cast,Overview,Rating,Release_Year,combined_features
+Inception,action scifi,christopher nolan,leonardo dicaprio,a thief enters dreams to steal secrets,8.8,2010,action scifi christopher nolan leonardo dicaprio a thief enters dreams to steal secrets
+Interstellar,scifi adventure,christopher nolan,matthew mcconaughey,a team travels through a wormhole,8.6,2014,scifi adventure christopher nolan matthew mcconaughey a team travels through a wormhole
+The Dark Knight,action crime,christopher nolan,christian bale,batman fights joker in gotham,9.0,2008,action crime christopher nolan christian bale batman fights joker in gotham
+Titanic,romance drama,james cameron,leonardo dicaprio,a love story aboard titanic,7.9,1997,romance drama james cameron leonardo dicaprio a love story aboard titanic
+Avatar,scifi adventure,james cameron,sam worthington,a marine explores pandora,7.8,2009,scifi adventure james cameron sam worthington a marine explores pandora
+The Shawshank Redemption,drama,frank darabont,tim robbins,a banker survives prison life,9.3,1994,drama frank darabont tim robbins a banker survives prison life
+Forrest Gump,drama romance,robert zemeckis,tom hanks,life journey of forrest gump,8.8,1994,drama romance robert zemeckis tom hanks life journey of forrest gump
+Gladiator,action drama,ridley scott,russell crowe,a roman general seeks revenge,8.5,2000,action drama ridley scott russell crowe a roman general seeks revenge
+Joker,crime drama,todd phillips,joaquin phoenix,origin story of joker,8.4,2019,crime drama todd phillips joaquin phoenix origin story of joker
+The Godfather,crime drama,francis ford coppola,al pacino,story of corleone crime family,9.2,1972,crime drama francis ford coppola al pacino story of corleone crime family
